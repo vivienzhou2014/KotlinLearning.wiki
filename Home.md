@@ -1,13 +1,16 @@
 # Variables
-### val: read-only
-### var: readable and writeable
-### type inference: if it is obvious what type it is, we don't need to specify the type
-function: 
+
 `fun main(){`
     `println()`
+
+### val: read-only
+### type inference: if it is obvious what type it is, we don't need to specify the type
     `val firstName: String = "Rahul"`
     `val firstName = "Rahul"`
+
+### var: readable and writeable
     `var weight = 160`
+
     `var myVariable: Double = 2.5`
     `var myVariable: Boolean = false`
 `}`
@@ -60,4 +63,47 @@ function:
 `}`
 
 #For loops
+`fun main(){`
+    `val mutableNames = mutablelistOf<String>("Ali","Maya","Chen")`
+    `for(name in names){`
+        `println(name)//Ali Maya Chen`
+    `}`
 
+    `for(i in 1..5){`
+        `println(i)//1 2 3 4 5`
+    `}`
+
+    `for(i in 1 until 5){`
+        `println(i)//1 2 3 4`
+    `}`
+`}`
+
+# Functions
+`fun myFunction(){`
+    `println("hello")`
+`}`
+
+`fun nameFunction(name: String){`
+    `println("hello, $name")`
+`}`
+
+`private fun namePrivateFunction(name: String){//can't be access from other classes or files`
+    `println("hello, $name")`
+`}`
+
+`fun main(){`
+    `myFunction()//hello`
+    `nameFunction("Judy")//hello, Judy`
+`}`
+
+# Nullability
+fun main(){
+    //val instagramBio : String? = null //adding ? so that the variable is allowed to have null value, so now instagramBio is a nullable string
+    ### we can't call any method on something that is null
+    val instagramBio : String? = "flower"
+    if(instagramBio != null){
+        println(instagramBio.toUpperCase())//FLOWER
+    }
+    ### a short cut for this if statement
+    println(instagramBio?.toUpperCase())//FLOWER
+}
