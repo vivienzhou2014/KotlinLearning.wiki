@@ -11,3 +11,53 @@ function:
     `var myVariable: Double = 2.5`
     `var myVariable: Boolean = false`
 `}`
+
+# Operators
+``fun main(){``
+    ``val s1 = "Call me"``
+    ``val s2 = "maybe"``
+    ``val combined = s1 + s2//an example of binary operator``
+    ``println(combined)``
+    ``val n1 = 9``
+    ``val n2 = 4``
+    ``val result = n1 / n2``
+    ``println(result)``
+``}``
+
+# Strings
+`fun main(){`
+    `val myString = "KOTLIN"`
+
+    `println(myString[0])//K`
+    `println(myString[1])//O`
+
+    `println(myString.isEmpty())//false`
+    `println(myString.length)//6`
+    `println(myString.substring(2, 4))//TL(2,3 included, go up to but not include 4)`
+
+    `println("The string is $myString")//use dollar sign to interpret value of variable -> "The string is KOTLIN"`
+`}`
+
+# Conditionals
+`fun main(){`
+    `val examScore = 88`
+    `if(examScore > 70){`
+        `println("you passed!")`
+    `}else{`
+        `println("you failed!")`
+    `}`
+`}`
+
+# Collections
+`fun main(){`
+    `val names = listOf("Ali","Maya","Chen")//immutable, can not add or remove element from list`
+    `println(names[2])//Chen`
+
+    `val mutableNames = mutablelistOf("Ali","Maya","Chen")//mutable now, but all element must be the same type`
+    `mutableNames.add("Dan")`
+
+    `//val names = listOf<String>("Ali","Maya","Chen")->we can specify to remind us the type of the list`
+`}`
+
+#For loops
+
