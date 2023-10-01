@@ -97,13 +97,13 @@
 `}`
 
 # Nullability
-fun main(){
-    //val instagramBio : String? = null //adding ? so that the variable is allowed to have null value, so now instagramBio is a nullable string
-    ### we can't call any method on something that is null
-    val instagramBio : String? = "flower"
-    if(instagramBio != null){
-        println(instagramBio.toUpperCase())//FLOWER
-    }
-    ### a short cut for this if statement
-    println(instagramBio?.toUpperCase())//FLOWER
-}
+`fun main(){`
+    `//val instagramBio : String? = null //adding ? so that the variable is allowed to have null value, so now instagramBio is a nullable string`
+    `### we can't call any method on something that is null`
+    `val instagramBio : String? = "flower"`
+    `if(instagramBio != null){`
+        `println(instagramBio.toUpperCase())//FLOWER`
+    `}`
+    `### a short cut for this if statement`
+    `println(instagramBio?.toUpperCase())//FLOWER`
+`}`
